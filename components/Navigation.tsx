@@ -2,20 +2,18 @@
 
 import { useTranslations, useLocale } from 'next-intl'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
 import { useState, useEffect } from 'react'
 
 const locales = [
   { code: 'en', label: 'EN' },
   { code: 'tr', label: 'TR' },
   { code: 'ru', label: 'RU' },
-  { code: 'uk', label: 'UK' },
+  { code: 'uk', label: 'UA' },
 ]
 
 export default function Navigation() {
   const t = useTranslations('nav')
   const locale = useLocale()
-  const pathname = usePathname()
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
 
@@ -32,16 +30,9 @@ export default function Navigation() {
     { key: 'contact', href: '#contact' },
   ]
 
-  // Build locale-switched path
-  const getLocalePath = (targetLocale: string) => {
-    const segments = pathname.split('/').filter(Boolean)
-    const isLocaleSegment = locales.some((l) => l.code === segments[0])
-    if (isLocaleSegment) segments[0] = targetLocale
-    else segments.unshift(targetLocale)
-    const path = '/' + segments.join('/')
-    // Default locale (en) has no prefix
-    return targetLocale === 'en' ? path.replace(/^\/en/, '') || '/' : path
-  }
+  // Single-page site: locale switch always goes to the locale root
+  const getLocalePath = (targetLocale: string) =>
+    targetLocale === 'en' ? '/' : `/${targetLocale}`
 
   return (
     <header
@@ -77,7 +68,7 @@ export default function Navigation() {
           {/* Right side: locale switcher + availability + mobile hamburger */}
           <div className="flex items-center gap-4">
             {/* Locale switcher */}
-            <div className="hidden sm:flex items-center gap-1">
+            <div className="hidden md:flex items-center gap-1">
               {locales.map((l) => (
                 <Link
                   key={l.code}
