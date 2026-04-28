@@ -4,6 +4,29 @@ import { useTranslations, useLocale } from 'next-intl'
 import Link from 'next/link'
 import { useState, useEffect } from 'react'
 
+// Locale switching must use a full-page navigation (plain <a>) so the
+// next-intl middleware can intercept and rewrite the request correctly.
+// Next.js client-side Link navigation bypasses the middleware for RSC fetches,
+// causing the locale to not update when switching to the default (en) locale.
+function LocaleLink({
+  code,
+  label,
+  className,
+  onClick,
+}: {
+  code: string
+  label: string
+  className: string
+  onClick?: () => void
+}) {
+  const href = code === 'en' ? '/' : `/${code}`
+  return (
+    <a href={href} className={className} onClick={onClick}>
+      {label}
+    </a>
+  )
+}
+
 const locales = [
   { code: 'en', label: 'EN' },
   { code: 'tr', label: 'TR' },
@@ -29,10 +52,6 @@ export default function Navigation() {
     { key: 'work', href: '#work' },
     { key: 'contact', href: '#contact' },
   ]
-
-  // Single-page site: locale switch always goes to the locale root
-  const getLocalePath = (targetLocale: string) =>
-    targetLocale === 'en' ? '/' : `/${targetLocale}`
 
   return (
     <header
@@ -70,17 +89,17 @@ export default function Navigation() {
             {/* Locale switcher */}
             <div className="hidden md:flex items-center gap-1">
               {locales.map((l) => (
-                <Link
+                <LocaleLink
                   key={l.code}
-                  href={getLocalePath(l.code)}
+                  code={l.code}
+                  label={l.label}
+
                   className={`font-sans text-xs font-semibold px-2 py-1 rounded transition-colors ${
                     locale === l.code
                       ? 'text-coral'
                       : 'text-ink/40 hover:text-ink/70'
                   }`}
-                >
-                  {l.label}
-                </Link>
+                />
               ))}
             </div>
 
@@ -132,16 +151,15 @@ export default function Navigation() {
           ))}
           <div className="flex items-center gap-3 pt-2 border-t border-ink/10">
             {locales.map((l) => (
-              <Link
+              <LocaleLink
                 key={l.code}
-                href={getLocalePath(l.code)}
+                code={l.code}
+                label={l.label}
                 className={`font-sans text-sm font-semibold px-2 py-1 ${
                   locale === l.code ? 'text-coral' : 'text-ink/40'
                 }`}
                 onClick={() => setMenuOpen(false)}
-              >
-                {l.label}
-              </Link>
+              />
             ))}
           </div>
         </div>
