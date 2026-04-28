@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "about": "Hakkımda",
+    "expertise": "Uzmanlık",
+    "work": "Çalışmalar",
+    "contact": "İletişim",
+    "available": "Proje için müsait"
+  },
+  "hero": {
+    "role": "Kıdemli Grafik Tasarımcı",
+    "name": "Elina\nImre.",
+    "tagline": "Cesur görseller. Dört dil. Konaklama sektörünün kalbinde bir tasarımcı.",
+    "ctaPrimary": "Birlikte çalışalım",
+    "ctaSecondary": "Çalışmalarımı incele",
+    "scrollHint": "Kaydır"
+  },
+  "about": {
+    "label": "Hakkımda",
+    "title": "Niyetle ve kültürel zekâyla tasarlamak.",
+    "body1": "Global seyahat ve konaklama sektöründe köklü deneyime sahip kıdemli bir grafik tasarımcıyım. Çalışmalarım; markalaşma, baskı ve dijital tasarımın kesişim noktasında yer alıyor — farklı misafirlere, pazarlara ve hedef kitlelere seslenen çok markalı otel gruplarının görsel kimliklerini şekillendiriyorum.",
+    "body2": "Beni farklı kılan şey: Dört dilde — İngilizce, Türkçe, Rusça ve Ukraynaca — özgün içerik yaratıp iletişim kurabiliyorum. Bu, markanın mesajının yalnızca çevrilmediği, her seferinde kültürel olarak doğru biçimde iletildiği anlamına geliyor.",
+    "body3": "Şu anda yarı zamanlı projeler ve serbest sözleşmeler için müsaitim. Sıfırdan bir marka inşa ediyor veya mevcut bir kimliği güçlendiriyor olun, konuşmayı çok isterim.",
+    "stat1Value": "10+",
+    "stat1Label": "Yıl deneyim",
+    "stat2Value": "4",
+    "stat2Label": "Dil",
+    "stat3Value": "∞",
+    "stat3Label": "Kahve tüketildi"
+  },
+  "expertise": {
+    "label": "Ne yapıyorum",
+    "title": "Dört disiplin. Tek tutarlı vizyon.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Kurumsal Kimlik",
+        "body": "Stratejiden nihai varlıklara kadar bütünleşik marka sistemleri. Çok katmanlı marka mimarisinde ve lüks, yaşam tarzı ile değer konumlandırması arasındaki ince ayrımda uzmanlaşıyorum."
+      },
+      {
+        "number": "02",
+        "title": "Baskı Tasarımı",
+        "body": "Dikkat çeken premium baskı materyalleri — broşürler, menüler, yönlendirme sistemleri ve sezonluk kampanyalar. Her seferinde baskıya hazır teslim."
+      },
+      {
+        "number": "03",
+        "title": "Dijital Pazarlama",
+        "body": "Kampanya görselleri, dijital reklamlar, e-posta şablonları ve açılış sayfaları. Dönüşüm odaklı tasarlanmış, tüm temas noktalarında marka tutarlılığı için kurulmuş."
+      },
+      {
+        "number": "04",
+        "title": "Sosyal Medya",
+        "body": "Birden fazla dil ve pazarda performans göstermek üzere tasarlanmış platforma özgü içerik sistemleri. Instagram'dan LinkedIn'e, markayla uyumlu ve özgün hissettiren içerikler."
+      }
+    ]
+  },
+  "hospitality": {
+    "label": "Uzmanlık alanım",
+    "title": "Dünyanın en görsel sektöründe on yıl.",
+    "body": "Günlük işim, konaklamadaki en karmaşık görsel ortamlardan birinin içinde geçiyor: farklı demografik yapılarda, pazarlarda ve fiyat noktalarında birden fazla otel markasını yöneten uluslararası bir seyahat operatörü — lüks tatil köyü misafirlerinden kurumsal seyahat profesyonellerine.",
+    "disclaimer": "Gizlilik sözleşmesi nedeniyle müşteri isimleri gizli tutulmaktadır; ancak deneyim ve çalışmaların derinliği tamamen paylaşılabilir.",
+    "pillars": [
+      "Çok markalı mimari ve yönergeler",
+      "Büyük ölçekli sezonluk kampanya tasarımı",
+      "Kültürel çeşitliliğe sahip hedef kitleler için tasarım",
+      "Marka tutarlılığı ile pazar adaptasyonunu dengeleme",
+      "B2B ve B2C marka farklılaştırma",
+      "Baskı + dijital + sosyal medya entegrasyonu"
+    ]
+  },
+  "languages": {
+    "label": "Doğası gereği çok dilli",
+    "title": "Tek tasarımcı.\nDört dil.",
+    "body": "Çeviri gecikmeleri yok. Kültürel körlük yok. Dört dilde de özgün içerik üretiyorum — her birinde akıcı bir şekilde, süreç olmadan.",
+    "items": [
+      { "lang": "English", "native": "English", "flag": "🇬🇧" },
+      { "lang": "Turkish", "native": "Türkçe", "flag": "🇹🇷" },
+      { "lang": "Russian", "native": "Русский", "flag": "🇷🇺" },
+      { "lang": "Ukrainian", "native": "Українська", "flag": "🇺🇦" }
+    ],
+    "cta": "Bu, markanızın Avrupa, Orta Asya ve ötesindeki pazarlarda özgün biçimde konuşabileceği anlamına geliyor — kendi sesini hiç kaybetmeden."
+  },
+  "work": {
+    "label": "Seçilmiş çalışmalar",
+    "title": "Gurur duyduğum projeler.",
+    "confidentialBadge": "Gizli müşteri",
+    "deliverables": "Teslim edilenler",
+    "items": [
+      {
+        "category": "Kurumsal Kimlik",
+        "title": "Çok Markalı Kimlik Sistemi",
+        "body": "Farklı misafir demografilerine yönelik ayrı otel markalarını yöneten bir konaklama grubu, grup düzeyinde tutarlılık korurken her markaya kendi kişiliğini kazandıran üst düzey bir tasarım sistemi gerektiriyordu.",
+        "deliverables": ["Marka yönergeleri", "Dijital şablonlar", "Baskı materyalleri", "Sosyal medya stil rehberleri"],
+        "accent": "coral"
+      },
+      {
+        "category": "Baskı + Dijital",
+        "title": "Sezonluk Kampanya — Tatil Seyahati",
+        "body": "Üç dil pazarında tatil seyahatçilerini hedefleyen çok pazarlı bir sezonluk kampanya için uçtan uca görsel kimlik. Her pazarda yerel hissettirirken kampanya bütünlüğünü koruyan kültürel açıdan hassas yaratıcı çalışmalar gerektirdi.",
+        "deliverables": ["Kampanya kimliği", "Baskı reklamları ve broşürler", "Dijital görüntülü reklamlar", "Sosyal medya içerikleri", "E-posta tasarımı"],
+        "accent": "teal"
+      },
+      {
+        "category": "Kurumsal Kimlik",
+        "title": "Kurumsal Seyahat Marka Yenilemesi",
+        "body": "Kurumsal müşterilere genişleyen bir tatil seyahat markasının B2B yönlü görsel dilini geliştirme. Brifing: sadık müşterilerin tanıdığını korurken kurumsal alıcıların ihtiyaç duyduğu profesyonelliği katmak.",
+        "deliverables": ["Marka denetimi", "Rafine görsel kimlik", "İş materyalleri", "Sunum şablonları"],
+        "accent": "ash"
+      },
+      {
+        "category": "Sosyal Medya",
+        "title": "Sosyal Medya Tasarım Sistemi",
+        "body": "Otel markalarından oluşan bir portföy için Instagram ve LinkedIn'de birden fazla dilde tutarlı ancak markaya özgü yayın yapılmasını sağlayan ölçeklenebilir bir içerik tasarım sistemi.",
+        "deliverables": ["İçerik ızgarası stratejisi", "Şablon kütüphanesi", "Markaya özgü yönergeler", "Çok dilli içerik çerçeveleri"],
+        "accent": "chiffon"
+      }
+    ]
+  },
+  "services": {
+    "label": "Hizmetler",
+    "title": "Sizin için neler yapabilirim.",
+    "body": "Yarı zamanlı projeler ve serbest sözleşmeler için müsaitim. Uzaktan çalışıyor ve saat diliminize uyum sağlıyorum.",
+    "items": [
+      "Marka kimliği & logo tasarımı",
+      "Görsel kimlik sistemleri ve yönergeler",
+      "Baskı tasarımı & baskıya hazır dosyalar",
+      "Dijital kampanya tasarımı",
+      "Sosyal medya tasarım sistemleri",
+      "Çok dilli içerik üretimi",
+      "Marka denetimleri & yaratıcı danışmanlık"
+    ],
+    "note": "Kaliteyi korumak adına sınırlı sayıda proje alıyorum. Erken iletişime geçin."
+  },
+  "contact": {
+    "label": "İletişime geçin",
+    "title": "Birlikte bir şeyler inşa edelim.",
+    "body": "Projenizi anlatın. 24 saat içinde size geri döneceğim.",
+    "namePlaceholder": "Adınız",
+    "emailPlaceholder": "E-posta adresiniz",
+    "typePlaceholder": "Proje türü",
+    "types": [
+      "Kurumsal Kimlik",
+      "Baskı Tasarımı",
+      "Dijital Kampanya",
+      "Sosyal Medya",
+      "Diğer / Henüz emin değilim"
+    ],
+    "messagePlaceholder": "Projenizi anlatın — ne kadar çok detay, o kadar iyi.",
+    "submit": "Mesaj gönder",
+    "sending": "Gönderiliyor…",
+    "successTitle": "Mesajınız alındı!",
+    "successBody": "İlginiz için teşekkürler. 24 saat içinde size ulaşacağım.",
+    "errorBody": "Bir hata oluştu. Lütfen tekrar deneyin veya doğrudan e-posta gönderin.",
+    "or": "Ya da bağlantı kurun",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "tagline": "Kıdemli Grafik Tasarımcı · Konaklama & Yaşam Tarzı",
+    "links": ["Hakkımda", "Uzmanlık", "Çalışmalar", "İletişim"],
+    "rights": "Tüm hakları saklıdır.",
+    "madeWith": "Özenle tasarlandı."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "about": "About",
+    "expertise": "Expertise",
+    "work": "Work",
+    "contact": "Contact",
+    "available": "Available for projects"
+  },
+  "hero": {
+    "role": "Senior Graphic Designer",
+    "name": "Elina\nImre.",
+    "tagline": "Bold visuals. Four languages. One designer — at home in hospitality.",
+    "ctaPrimary": "Let's work together",
+    "ctaSecondary": "See my work",
+    "scrollHint": "Scroll"
+  },
+  "about": {
+    "label": "About",
+    "title": "Designing with intent and cultural intelligence.",
+    "body1": "I'm a senior graphic designer with deep roots in the global travel and hospitality industry. My work lives at the intersection of branding, print, and digital — shaping visual identities for multi-brand hospitality groups that speak to different guests, markets, and moods.",
+    "body2": "What sets me apart: I design and communicate natively in four languages — English, Turkish, Russian, and Ukrainian. That means your brand story doesn't just translate; it lands culturally, every time.",
+    "body3": "I'm currently open to part-time projects and freelance contracts. Whether you're building a brand from scratch or evolving an existing identity, I'd love to talk.",
+    "stat1Value": "10+",
+    "stat1Label": "Years of experience",
+    "stat2Value": "4",
+    "stat2Label": "Languages",
+    "stat3Value": "∞",
+    "stat3Label": "Coffee consumed"
+  },
+  "expertise": {
+    "label": "What I do",
+    "title": "Four disciplines. One cohesive vision.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Brand Identity",
+        "body": "Cohesive brand systems from strategy through to final assets. I specialise in multi-tier brand architecture and the nuanced differentiation between luxury, lifestyle, and value positioning."
+      },
+      {
+        "number": "02",
+        "title": "Print Design",
+        "body": "Premium print collateral that commands attention — brochures, menus, wayfinding, and seasonal campaigns. Delivered production-ready, every time."
+      },
+      {
+        "number": "03",
+        "title": "Digital Marketing",
+        "body": "Campaign visuals, display advertising, email templates, and landing pages. Designed for conversion, built for brand consistency across every touchpoint."
+      },
+      {
+        "number": "04",
+        "title": "Social Media",
+        "body": "Platform-native content systems designed to perform in multiple languages and markets. From Instagram to LinkedIn, content that looks on-brand and feels native."
+      }
+    ]
+  },
+  "hospitality": {
+    "label": "My niche",
+    "title": "A decade inside the world's most visual industry.",
+    "body": "My day-to-day is inside one of the most complex visual environments in hospitality: an international travel operator managing multiple hotel brands across different demographics, markets, and price points — from luxury resort guests to savvy corporate travellers.",
+    "disclaimer": "Client names are confidential due to NDA, but the experience and depth of work are very much on the table.",
+    "pillars": [
+      "Multi-brand architecture & guidelines",
+      "Seasonal campaign design at scale",
+      "Designing for culturally diverse audiences",
+      "Balancing brand consistency with market adaptation",
+      "B2B and B2C brand differentiation",
+      "Print + digital + social integration"
+    ]
+  },
+  "languages": {
+    "label": "Multilingual by nature",
+    "title": "One designer.\nFour languages.",
+    "body": "No translation delays. No cultural blind spots. I create original content in all four languages — each with native fluency, not a workflow.",
+    "items": [
+      { "lang": "English", "native": "English", "flag": "🇬🇧" },
+      { "lang": "Turkish", "native": "Türkçe", "flag": "🇹🇷" },
+      { "lang": "Russian", "native": "Русский", "flag": "🇷🇺" },
+      { "lang": "Ukrainian", "native": "Українська", "flag": "🇺🇦" }
+    ],
+    "cta": "This means your brand can speak authentically to markets across Europe, Central Asia, and beyond — without ever losing its voice."
+  },
+  "work": {
+    "label": "Selected work",
+    "title": "Projects I'm proud of.",
+    "confidentialBadge": "Confidential client",
+    "deliverables": "Deliverables",
+    "items": [
+      {
+        "category": "Brand Identity",
+        "title": "Multi-Brand Identity System",
+        "body": "A hospitality group managing distinct hotel brands for different guest demographics required a parent-level design system that gave each brand its own personality while maintaining coherence at group level. The challenge: luxury and budget brands sharing the same infrastructure without visual compromise.",
+        "deliverables": ["Brand guidelines", "Digital templates", "Print collateral", "Social media style guides"],
+        "accent": "coral"
+      },
+      {
+        "category": "Print + Digital",
+        "title": "Seasonal Campaign — Leisure Travel",
+        "body": "End-to-end visual identity for a multi-market seasonal campaign targeting leisure travellers across three language markets. Required culturally sensitive creative that felt local in each market while maintaining campaign cohesion.",
+        "deliverables": ["Campaign identity", "Print ads & brochures", "Digital display ads", "Social media content", "Email design"],
+        "accent": "teal"
+      },
+      {
+        "category": "Brand Identity",
+        "title": "Corporate Travel Brand Refresh",
+        "body": "Evolving the B2B-facing visual language for a leisure travel brand expanding into corporate clientele. The brief: keep what loyal customers recognise, add the professionalism that corporate buyers need.",
+        "deliverables": ["Brand audit", "Refined visual identity", "Business collateral", "Presentation templates"],
+        "accent": "ash"
+      },
+      {
+        "category": "Social Media",
+        "title": "Social Media Design System",
+        "body": "A scalable content design system for a portfolio of hotel brands enabling consistent but brand-specific publishing across Instagram and LinkedIn in multiple languages. Built for in-house teams to execute without losing brand integrity.",
+        "deliverables": ["Content grid strategy", "Template library", "Brand-specific guidelines", "Multi-language copy frameworks"],
+        "accent": "chiffon"
+      }
+    ]
+  },
+  "services": {
+    "label": "Services",
+    "title": "What I can do for you.",
+    "body": "Available for part-time projects and freelance contracts. I work remotely and adapt to your timezone.",
+    "items": [
+      "Brand identity & logo design",
+      "Visual identity systems & guidelines",
+      "Print design & production-ready files",
+      "Digital campaign design",
+      "Social media design systems",
+      "Multilingual content creation",
+      "Brand audits & creative consultations"
+    ],
+    "note": "I take on a limited number of projects to maintain quality. Reach out early."
+  },
+  "contact": {
+    "label": "Get in touch",
+    "title": "Let's build something together.",
+    "body": "Tell me about your project. I'll get back to you within 24 hours.",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your email",
+    "typePlaceholder": "Project type",
+    "types": [
+      "Brand Identity",
+      "Print Design",
+      "Digital Campaign",
+      "Social Media",
+      "Other / Not sure yet"
+    ],
+    "messagePlaceholder": "Tell me about your project — the more detail, the better.",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "successTitle": "Message received!",
+    "successBody": "Thank you for reaching out. I'll be in touch within 24 hours.",
+    "errorBody": "Something went wrong. Please try again or email me directly.",
+    "or": "Or connect on",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "tagline": "Senior Graphic Designer · Hospitality & Lifestyle",
+    "links": ["About", "Expertise", "Work", "Contact"],
+    "rights": "All rights reserved.",
+    "madeWith": "Designed with care."
+  }
+}
