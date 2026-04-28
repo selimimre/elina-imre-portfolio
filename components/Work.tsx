@@ -2,6 +2,8 @@
 
 import { useTranslations, useMessages } from 'next-intl'
 import { useEffect, useRef } from 'react'
+import Image from 'next/image'
+import type { PortfolioProject } from '@/types/portfolio'
 
 const accentMap: Record<string, string> = {
   coral: 'bg-coral text-white',
@@ -24,16 +26,17 @@ const dotMap: Record<string, string> = {
   chiffon: 'bg-[#f4f1bb]',
 }
 
-const accents = ['coral', 'teal', 'ash', 'chiffon']
+const fallbackAccents = ['coral', 'teal', 'ash', 'chiffon']
 
 type WorkMessages = {
   work: { items: Array<{ deliverables: string[] }> }
 }
 
-export default function Work() {
+export default function Work({ portfolioProjects = [] }: { portfolioProjects?: PortfolioProject[] }) {
   const t = useTranslations('work')
   const messages = useMessages() as unknown as WorkMessages
   const ref = useRef<HTMLElement>(null)
+  const useRealProjects = portfolioProjects.length > 0
 
   useEffect(() => {
     const el = ref.current
@@ -52,13 +55,30 @@ export default function Work() {
     return () => observer.disconnect()
   }, [])
 
-  const items = [0, 1, 2, 3].map((i) => ({
+  // Placeholder items from translations (shown when no real projects yet)
+  const placeholderItems = [0, 1, 2, 3].map((i) => ({
+    key: String(i),
     category: t(`items.${i}.category`),
     title: t(`items.${i}.title`),
     body: t(`items.${i}.body`),
     deliverables: (messages.work.items[i]?.deliverables ?? []) as string[],
-    accent: accents[i],
+    accent: fallbackAccents[i],
+    confidential: true,
+    images: [] as string[],
   }))
+
+  const displayItems = useRealProjects
+    ? portfolioProjects.map((p) => ({
+        key: p.id,
+        category: p.category,
+        title: p.title,
+        body: p.brief,
+        deliverables: p.deliverables,
+        accent: p.accent,
+        confidential: p.confidential,
+        images: p.images,
+      }))
+    : placeholderItems
 
   return (
     <section id="work" className="bg-linen section-spacing" ref={ref}>
@@ -69,15 +89,26 @@ export default function Work() {
           <h2 className="reveal section-title">{t('title')}</h2>
         </div>
 
-        {/* Case study cards */}
+        {/* Cards grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          {items.map((item, i) => (
+          {displayItems.map((item) => (
             <article
-              key={i}
+              key={item.key}
               className={`reveal bg-white rounded-2xl overflow-hidden border-l-4 ${borderMap[item.accent]} group hover:shadow-xl hover:-translate-y-1 transition-all duration-300`}
             >
-              {/* Color strip header */}
-              <div className={`h-1.5 ${dotMap[item.accent]}`} />
+              {/* Image (if available) */}
+              {item.images.length > 0 ? (
+                <div className="relative h-52 overflow-hidden">
+                  <Image
+                    src={item.images[0]}
+                    alt={item.title}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+              ) : (
+                <div className={`h-1.5 ${dotMap[item.accent]}`} />
+              )}
 
               <div className="p-7 md:p-8">
                 {/* Category + confidential badge */}
@@ -85,13 +116,15 @@ export default function Work() {
                   <span className={`inline-flex items-center font-sans text-xs font-bold px-3 py-1.5 rounded-full ${accentMap[item.accent]}`}>
                     {item.category}
                   </span>
-                  <span className="inline-flex items-center gap-1.5 font-sans text-xs text-ink/40 border border-ink/10 px-3 py-1.5 rounded-full">
-                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
-                      <rect x="2" y="4" width="6" height="5" rx="1" stroke="currentColor" strokeWidth="1" />
-                      <path d="M3.5 4V3a1.5 1.5 0 013 0v1" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
-                    </svg>
-                    {t('confidentialBadge')}
-                  </span>
+                  {item.confidential && (
+                    <span className="inline-flex items-center gap-1.5 font-sans text-xs text-ink/40 border border-ink/10 px-3 py-1.5 rounded-full">
+                      <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                        <rect x="2" y="4" width="6" height="5" rx="1" stroke="currentColor" strokeWidth="1" />
+                        <path d="M3.5 4V3a1.5 1.5 0 013 0v1" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
+                      </svg>
+                      {t('confidentialBadge')}
+                    </span>
+                  )}
                 </div>
 
                 <h3 className="font-display text-2xl md:text-3xl font-semibold text-ink mb-4 leading-tight">
@@ -101,22 +134,20 @@ export default function Work() {
                   {item.body}
                 </p>
 
-                {/* Deliverables */}
-                <div>
-                  <p className="font-sans text-xs font-semibold text-ink/40 tracking-widest uppercase mb-3">
-                    {t('deliverables')}
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    {item.deliverables.map((d) => (
-                      <span
-                        key={d}
-                        className="font-sans text-xs text-ink/60 bg-linen px-3 py-1 rounded-full"
-                      >
-                        {d}
-                      </span>
-                    ))}
+                {item.deliverables.length > 0 && (
+                  <div>
+                    <p className="font-sans text-xs font-semibold text-ink/40 tracking-widest uppercase mb-3">
+                      {t('deliverables')}
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      {item.deliverables.map((d) => (
+                        <span key={d} className="font-sans text-xs text-ink/60 bg-linen px-3 py-1 rounded-full">
+                          {d}
+                        </span>
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
             </article>
           ))}
