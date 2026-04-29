@@ -1,7 +1,7 @@
 'use client'
 
 import { useTranslations, useMessages } from 'next-intl'
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import type { PortfolioProject } from '@/types/portfolio'
 
@@ -37,6 +37,17 @@ export default function Work({ portfolioProjects = [] }: { portfolioProjects?: P
   const messages = useMessages() as unknown as WorkMessages
   const ref = useRef<HTMLElement>(null)
   const useRealProjects = portfolioProjects.length > 0
+  const [imageIndices, setImageIndices] = useState<Record<string, number>>({})
+
+  const getIdx = (key: string) => imageIndices[key] ?? 0
+  const prevImg = (key: string, total: number, e: React.MouseEvent) => {
+    e.stopPropagation()
+    setImageIndices(p => ({ ...p, [key]: ((p[key] ?? 0) - 1 + total) % total }))
+  }
+  const nextImg = (key: string, total: number, e: React.MouseEvent) => {
+    e.stopPropagation()
+    setImageIndices(p => ({ ...p, [key]: ((p[key] ?? 0) + 1) % total }))
+  }
 
   useEffect(() => {
     const el = ref.current
@@ -96,15 +107,41 @@ export default function Work({ portfolioProjects = [] }: { portfolioProjects?: P
               key={item.key}
               className={`reveal bg-white rounded-2xl overflow-hidden border-l-4 ${borderMap[item.accent]} group hover:shadow-xl hover:-translate-y-1 transition-all duration-300`}
             >
-              {/* Image (if available) */}
+              {/* Image carousel (if available) */}
               {item.images.length > 0 ? (
                 <div className="relative h-52 overflow-hidden">
                   <Image
-                    src={item.images[0]}
-                    alt={item.title}
+                    src={item.images[getIdx(item.key)]}
+                    alt={`${item.title} — image ${getIdx(item.key) + 1}`}
                     fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="object-cover transition-opacity duration-300"
                   />
+                  {item.images.length > 1 && (
+                    <>
+                      <button
+                        onClick={(e) => prevImg(item.key, item.images.length, e)}
+                        className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 text-white flex items-center justify-center transition-colors"
+                        aria-label="Previous image"
+                      >
+                        ‹
+                      </button>
+                      <button
+                        onClick={(e) => nextImg(item.key, item.images.length, e)}
+                        className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 text-white flex items-center justify-center transition-colors"
+                        aria-label="Next image"
+                      >
+                        ›
+                      </button>
+                      <div className="absolute bottom-2 left-0 right-0 flex justify-center gap-1.5">
+                        {item.images.map((_, i) => (
+                          <span
+                            key={i}
+                            className={`block w-1.5 h-1.5 rounded-full transition-colors ${i === getIdx(item.key) ? 'bg-white' : 'bg-white/40'}`}
+                          />
+                        ))}
+                      </div>
+                    </>
+                  )}
                 </div>
               ) : (
                 <div className={`h-1.5 ${dotMap[item.accent]}`} />
