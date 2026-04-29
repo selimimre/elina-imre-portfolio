@@ -1,5 +1,6 @@
 import { setRequestLocale } from 'next-intl/server'
 import portfolioData from '@/data/portfolio.json'
+import type { PortfolioProject } from '@/types/portfolio'
 import Navigation from '@/components/Navigation'
 import Hero from '@/components/Hero'
 import About from '@/components/About'
@@ -28,7 +29,7 @@ export default function Home({ params: { locale } }: { params: { locale: string 
       <Expertise />
       <Hospitality />
       <Languages />
-      <Work portfolioProjects={portfolioData.projects} />
+      <Work portfolioProjects={portfolioData.projects as PortfolioProject[]} />
       <Services />
       <Contact />
       <Footer />
