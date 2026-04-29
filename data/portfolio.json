@@ -1,3 +1,30 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "id": "silanka-2024",
+      "createdAt": "2024-07-08T00:00:00.000Z",
+      "category": "Brand Identity",
+      "title": "SILANKA — Jewelry Brand Identity",
+      "brief": "SILANKA is a Ukrainian brand of handcrafted beaded necklaces, reviving the tradition of the Silyanka — a centuries-old symbol of Ukrainian cultural heritage. The brand needed a complete identity system that would honour that heritage while feeling contemporary across digital and physical touchpoints.\n\nThe central challenge was authenticity: a brand that reads as unmistakably Ukrainian without leaning on cliché. The logo draws from the Tryzub (Ukrainian national trident), reinterpreted through geometric folk motifs — diamond and arrow forms that echo traditional embroidery patterns. It holds up in full colour, monochrome, and laser-engraved on wood.\n\nFrom there the identity extended across every brand touchpoint: custom wooden packaging to reflect the handmade, sustainable nature of the product; transparent sticker labels; a wax seal for premium packaging; and a full Instagram template suite. The result is a cohesive system that scales from a hand-stamped card to a social media campaign — consistent, rooted, and distinctly SILANKA.",
+      "deliverables": [
+        "Logo design & brand guidelines",
+        "Colour palette & typography system",
+        "Wooden packaging design (laser-engraved)",
+        "Sticker & label design",
+        "Wax seal / stamp design",
+        "Social media template suite"
+      ],
+      "accent": "teal",
+      "confidential": false,
+      "images": [
+        "/portfolio/silanka-2024/image-0.png",
+        "/portfolio/silanka-2024/image-1.png",
+        "/portfolio/silanka-2024/image-2.png",
+        "/portfolio/silanka-2024/image-3.png",
+        "/portfolio/silanka-2024/image-4.png",
+        "/portfolio/silanka-2024/image-5.png",
+        "/portfolio/silanka-2024/image-6.png"
+      ]
+    }
+  ]
 }
