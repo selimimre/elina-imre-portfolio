@@ -97,25 +97,49 @@ export default function About() {
           <p className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-ink/40 mb-6">
             Selected International Exhibitions
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
             {[
-              { src: '/about/recognition/dubai-1.jpg',           year: '2023', title: 'Exhibiting Artist',            venue: 'Arts DAO Fest · Dubai' },
-              { src: '/about/recognition/ny-2025.jpg',           year: '2025', title: 'International Artist Showcase', venue: 'New York City' },
-              { src: '/about/recognition/times-square-2026.jpg', year: '2026', title: 'Times Square Billboard',        venue: 'New York City' },
+              {
+                src: '/about/recognition/dubai-1.jpg',
+                year: '2023',
+                title: 'Exhibiting Artist',
+                venue: 'Arts DAO Fest · Dubai',
+                description: 'Selected to showcase digital illustrations at Dubai\'s first large-scale decentralised art festival. Brought digital-native work into a physical, high-profile gallery setting alongside the Arts DAO community.',
+              },
+              {
+                src: '/about/recognition/ny-2025.jpg',
+                year: '2025',
+                title: 'International Artist Showcase',
+                venue: 'New York City',
+                description: 'Chosen through a competitive curatorial process to exhibit at one of the world\'s largest digital art gatherings in New York City — participating in the global Artist Showcase alongside international creators.',
+              },
+              {
+                src: '/about/recognition/times-square-2026.jpg',
+                year: '2026',
+                title: 'Times Square Billboard Feature',
+                venue: 'New York City',
+                description: 'Selected from a global pool of creators to have digital artwork featured on the iconic Times Square billboards, reaching an audience of thousands in the heart of New York City.',
+              },
             ].map((ev) => (
-              <div key={ev.src} className="relative rounded-xl overflow-hidden aspect-[3/4] md:aspect-[3/4]">
-                <Image
-                  src={ev.src}
-                  alt={`${ev.title} — ${ev.venue}`}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 50vw, 25vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />
-                <div className="absolute bottom-3 left-3 right-3">
-                  <p className="font-sans text-[10px] font-bold text-white/60 tracking-widest uppercase mb-0.5">{ev.year}</p>
-                  <p className="font-sans text-xs font-semibold text-white leading-snug">{ev.title}</p>
-                  <p className="font-sans text-[10px] text-white/65 mt-0.5">{ev.venue}</p>
+              <div key={ev.src} className="rounded-2xl overflow-hidden border border-ash/20 bg-linen/50">
+                <div className="relative h-52 overflow-hidden">
+                  <Image
+                    src={ev.src}
+                    alt={`${ev.title} — ${ev.venue}`}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
+                  <div className="absolute top-3 left-3">
+                    <span className="font-sans text-[10px] font-bold tracking-widest uppercase bg-black/50 text-white/80 px-2 py-1 rounded-full">
+                      {ev.year}
+                    </span>
+                  </div>
+                </div>
+                <div className="p-5">
+                  <p className="font-sans text-xs font-bold text-ink mb-0.5">{ev.title}</p>
+                  <p className="font-sans text-[11px] text-coral font-medium mb-3">{ev.venue}</p>
+                  <p className="font-sans text-xs text-ink/55 leading-relaxed">{ev.description}</p>
                 </div>
               </div>
             ))}
