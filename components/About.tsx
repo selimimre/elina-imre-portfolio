@@ -91,6 +91,37 @@ export default function About() {
             <div className="absolute -bottom-6 -left-6 w-32 h-32 rounded-full bg-teal/10 -z-10" />
           </div>
         </div>
+
+        {/* Recognition strip */}
+        <div className="reveal mt-16 md:mt-20">
+          <p className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-ink/40 mb-6">
+            Selected International Exhibitions
+          </p>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            {[
+              { src: '/about/recognition/dubai-1.jpg',          year: '2023', title: 'Exhibiting Artist',           venue: 'Arts DAO Fest · Dubai' },
+              { src: '/about/recognition/dubai-2.jpg',          year: '2023', title: 'Exhibiting Artist',           venue: 'Arts DAO Fest · Dubai' },
+              { src: '/about/recognition/ny-2025.jpg',          year: '2025', title: 'International Artist Showcase', venue: 'New York City' },
+              { src: '/about/recognition/times-square-2026.jpg', year: '2026', title: 'Times Square Billboard',      venue: 'New York City' },
+            ].map((ev) => (
+              <div key={ev.src} className="relative rounded-xl overflow-hidden aspect-[3/4] md:aspect-[3/4]">
+                <Image
+                  src={ev.src}
+                  alt={`${ev.title} — ${ev.venue}`}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 50vw, 25vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="font-sans text-[10px] font-bold text-white/60 tracking-widest uppercase mb-0.5">{ev.year}</p>
+                  <p className="font-sans text-xs font-semibold text-white leading-snug">{ev.title}</p>
+                  <p className="font-sans text-[10px] text-white/65 mt-0.5">{ev.venue}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   )
