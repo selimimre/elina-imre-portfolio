@@ -97,12 +97,11 @@ export default function About() {
           <p className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-ink/40 mb-6">
             Selected International Exhibitions
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
             {[
-              { src: '/about/recognition/dubai-1.jpg',          year: '2023', title: 'Exhibiting Artist',           venue: 'Arts DAO Fest · Dubai' },
-              { src: '/about/recognition/dubai-2.jpg',          year: '2023', title: 'Exhibiting Artist',           venue: 'Arts DAO Fest · Dubai' },
-              { src: '/about/recognition/ny-2025.jpg',          year: '2025', title: 'International Artist Showcase', venue: 'New York City' },
-              { src: '/about/recognition/times-square-2026.jpg', year: '2026', title: 'Times Square Billboard',      venue: 'New York City' },
+              { src: '/about/recognition/dubai-1.jpg',           year: '2023', title: 'Exhibiting Artist',            venue: 'Arts DAO Fest · Dubai' },
+              { src: '/about/recognition/ny-2025.jpg',           year: '2025', title: 'International Artist Showcase', venue: 'New York City' },
+              { src: '/about/recognition/times-square-2026.jpg', year: '2026', title: 'Times Square Billboard',        venue: 'New York City' },
             ].map((ev) => (
               <div key={ev.src} className="relative rounded-xl overflow-hidden aspect-[3/4] md:aspect-[3/4]">
                 <Image
