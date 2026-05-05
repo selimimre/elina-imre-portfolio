@@ -1,6 +1,26 @@
 {
   "projects": [
     {
+      "id": "full-house-nft-collection-1777981351791",
+      "createdAt": "2026-05-05T11:42:34.647Z",
+      "category": "Other",
+      "title": "Full House (NFT Collection)",
+      "brief": "A Hand-Drawn Tribute to Cultural Icons\r\n\r\nFull House is a premium collection of 53 unique portraits reimagining celebrities as a luxury deck of cards. Each piece was meticulously hand-drawn in Procreate, blending fine-art portraiture with the digital frontier.\r\n\r\nHighlights:\r\n\r\n100% Manual Craftsmanship: Every stroke was hand-applied, ensuring a signature, artisanal feel for every card.\r\n\r\nMeticulous Detail: Focused on capturing the distinct persona and spirit of each icon through high-detail digital painting.\r\n\r\nDual-Nature Assets: Fully optimized for the NFT space and formatted as high-resolution, print-ready files for physical decks or gallery displays.",
+      "deliverables": [
+        "Custom Branding for the Series",
+        "High-Resolution Print-Ready Files",
+        "Optimized Asset Collection",
+        "Unique Digital Portrait"
+      ],
+      "accent": "coral",
+      "confidential": true,
+      "images": [
+        "/portfolio/full-house-nft-collection-1777981351791/image-0.jpg",
+        "/portfolio/full-house-nft-collection-1777981351791/image-1.jpg",
+        "/portfolio/full-house-nft-collection-1777981351791/image-2.jpg"
+      ]
+    },
+    {
       "id": "silanka-2024",
       "createdAt": "2024-07-08T00:00:00.000Z",
       "category": "Brand Identity",
