@@ -8,6 +8,8 @@ import Expertise from '@/components/Expertise'
 import Hospitality from '@/components/Hospitality'
 import Languages from '@/components/Languages'
 import Work from '@/components/Work'
+import CreativeStyles from '@/components/CreativeStyles'
+import Testimonials from '@/components/Testimonials'
 import Services from '@/components/Services'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
@@ -30,6 +32,8 @@ export default function Home({ params: { locale } }: { params: { locale: string 
       <Hospitality />
       <Languages />
       <Work portfolioProjects={portfolioData.projects as PortfolioProject[]} />
+      <CreativeStyles />
+      <Testimonials />
       <Services />
       <Contact />
       <Footer />
