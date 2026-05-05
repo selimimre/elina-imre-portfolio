@@ -29,7 +29,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen bg-linen flex flex-col justify-center overflow-hidden"
+      className="relative bg-linen flex flex-col justify-center overflow-hidden"
       ref={ref}
     >
       {/* Decorative coral circle */}
@@ -43,7 +43,7 @@ export default function Hero() {
         aria-hidden
       />
 
-      <div className="site-container pt-28 md:pt-32 pb-16 relative z-10">
+      <div className="site-container pt-32 md:pt-36 pb-20 md:pb-24 relative z-10">
         <div className="max-w-5xl">
           {/* Role label */}
           <p className="reveal section-label mb-6 md:mb-8">
