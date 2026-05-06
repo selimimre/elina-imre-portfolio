@@ -2,6 +2,7 @@
 
 import { useTranslations, useLocale } from 'next-intl'
 import Link from 'next/link'
+import Image from 'next/image'
 import { useState, useEffect } from 'react'
 
 // Locale switching must use a full-page navigation (plain <a>) so the
@@ -66,9 +67,16 @@ export default function Navigation() {
           {/* Logo / Name */}
           <Link
             href={locale === 'en' ? '/' : `/${locale}`}
-            className="font-display text-xl font-semibold text-ink tracking-tight hover:text-coral transition-colors"
+            className="hover:opacity-70 transition-opacity"
+            aria-label="Elina Imre — Home"
           >
-            Elina Imre
+            <Image
+              src="/elina-logo.svg"
+              alt="Elina Imre"
+              width={48}
+              height={48}
+              priority
+            />
           </Link>
 
           {/* Desktop nav */}

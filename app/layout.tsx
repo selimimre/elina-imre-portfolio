@@ -36,6 +36,10 @@ export const metadata: Metadata = {
     'freelance designer',
   ],
   authors: [{ name: 'Elina Imre' }],
+  icons: {
+    icon: '/elina-logo.svg',
+    shortcut: '/elina-logo.svg',
+  },
   openGraph: {
     type: 'website',
     locale: 'en_GB',
