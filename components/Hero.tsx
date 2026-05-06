@@ -57,7 +57,7 @@ export default function Hero() {
               width={500}
               height={500}
               priority
-              className="h-28 md:h-40 lg:h-52 w-auto"
+              className="w-72 md:w-[480px] lg:w-[620px] h-auto"
             />
           </div>
 
