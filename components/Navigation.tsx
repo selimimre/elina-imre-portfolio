@@ -3,6 +3,7 @@
 import { useTranslations, useLocale } from 'next-intl'
 import Link from 'next/link'
 import Image from 'next/image'
+
 import { useState, useEffect } from 'react'
 
 // Locale switching must use a full-page navigation (plain <a>) so the
@@ -73,8 +74,8 @@ export default function Navigation() {
             <Image
               src="/elina-logo.svg"
               alt="Elina Imre"
-              width={48}
-              height={48}
+              width={72}
+              height={72}
               priority
             />
           </Link>
