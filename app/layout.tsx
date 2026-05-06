@@ -37,8 +37,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Elina Imre' }],
   icons: {
-    icon: '/elina-logo.svg',
-    shortcut: '/elina-logo.svg',
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
   },
   openGraph: {
     type: 'website',
