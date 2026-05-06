@@ -2,6 +2,7 @@
 
 import { useTranslations } from 'next-intl'
 import { useEffect, useRef } from 'react'
+import Image from 'next/image'
 
 export default function Hero() {
   const t = useTranslations('hero')
@@ -23,8 +24,6 @@ export default function Hero() {
     observer.observe(el)
     return () => observer.disconnect()
   }, [])
-
-  const nameParts = t('name').split('\n')
 
   return (
     <section
@@ -50,23 +49,17 @@ export default function Hero() {
             {t('role')}
           </p>
 
-          {/* Name — the hero element */}
-          <h1 className="reveal font-display font-bold text-ink leading-none tracking-tight mb-6 md:mb-8"
-            style={{ fontSize: 'clamp(3.5rem, 11vw, 10rem)' }}
-          >
-            {nameParts.map((part, i) => (
-              <span key={i} className="block">
-                {i === nameParts.length - 1 ? (
-                  <>
-                    {part.slice(0, -1)}
-                    <span className="text-coral">.</span>
-                  </>
-                ) : (
-                  part
-                )}
-              </span>
-            ))}
-          </h1>
+          {/* Name — logo */}
+          <div className="reveal mb-6 md:mb-8">
+            <Image
+              src="/elina-logo.svg"
+              alt="Elina Imre"
+              width={500}
+              height={500}
+              priority
+              className="w-64 md:w-96 lg:w-[480px] h-auto"
+            />
+          </div>
 
           {/* Tagline */}
           <p className="reveal font-sans text-lg md:text-xl text-ink/60 max-w-xl leading-relaxed mb-10 md:mb-12">
