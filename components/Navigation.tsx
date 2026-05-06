@@ -2,7 +2,6 @@
 
 import { useTranslations, useLocale } from 'next-intl'
 import Link from 'next/link'
-import Image from 'next/image'
 
 import { useState, useEffect } from 'react'
 
@@ -68,16 +67,9 @@ export default function Navigation() {
           {/* Logo / Name */}
           <Link
             href={locale === 'en' ? '/' : `/${locale}`}
-            className="hover:opacity-70 transition-opacity"
-            aria-label="Elina Imre — Home"
+            className="font-display text-xl font-semibold text-ink tracking-tight hover:text-coral transition-colors"
           >
-            <Image
-              src="/elina-logo.svg"
-              alt="Elina Imre"
-              width={72}
-              height={72}
-              priority
-            />
+            Elina Imre
           </Link>
 
           {/* Desktop nav */}
