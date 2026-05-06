@@ -42,7 +42,7 @@ export default function Hero() {
         aria-hidden
       />
 
-      <div className="site-container pt-32 md:pt-36 pb-20 md:pb-24 relative z-10">
+      <div className="site-container pt-24 md:pt-28 pb-16 md:pb-20 relative z-10">
         <div className="max-w-5xl">
           {/* Role label */}
           <p className="reveal section-label mb-6 md:mb-8">
@@ -57,7 +57,7 @@ export default function Hero() {
               width={500}
               height={500}
               priority
-              className="w-64 md:w-96 lg:w-[480px] h-auto"
+              className="w-[282px] md:w-[422px] lg:w-[528px] h-auto"
             />
           </div>
 
