@@ -119,11 +119,11 @@ export default function CreativeStyles() {
             >
               {/* Image or placeholder */}
               {style.image ? (
-                <div className="relative h-52 overflow-hidden">
+                <div className="relative aspect-square overflow-hidden">
                   {/* Image wired in when provided */}
                 </div>
               ) : (
-                <div className={`h-48 ${accentPlaceholder[style.accent]} flex items-center justify-center`}>
+                <div className={`aspect-square ${accentPlaceholder[style.accent]} flex items-center justify-center`}>
                   <div className={`w-12 h-12 rounded-full ${accentBar[style.accent]} opacity-30`} />
                 </div>
               )}
