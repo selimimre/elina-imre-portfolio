@@ -109,7 +109,7 @@ export default function Work({ portfolioProjects = [] }: { portfolioProjects?: P
             >
               {/* Image carousel (if available) */}
               {item.images.length > 0 ? (
-                <div className="relative h-52 overflow-hidden">
+                <div className="relative h-[290px] overflow-hidden">
                   <Image
                     src={item.images[getIdx(item.key)]}
                     alt={`${item.title} — image ${getIdx(item.key) + 1}`}
