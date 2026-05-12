@@ -1,6 +1,19 @@
 {
   "projects": [
     {
+      "id": "event-large-scale-print-design-1778615264829",
+      "createdAt": "2026-05-12T19:47:45.000Z",
+      "category": "Print Design",
+      "title": "Event & Large Scale Print Design",
+      "brief": "A sustained two-year collaboration focused on scaling a cohesive brand identity across diverse physical environments. The scope of work required a rigorous approach to layout precision, ensuring visual impact stayed consistent from handheld marketing collateral to large-format environmental graphics. By managing technical print specifications for various substrates, high-resolution assets were delivered and optimized for both massive event installations and high-traffic outdoor advertising.",
+      "deliverables": [
+        "High-impact billboard design  "
+      ],
+      "accent": "coral",
+      "confidential": true,
+      "images": []
+    },
+    {
       "id": "full-house-nft-collection-1777981351791",
       "createdAt": "2026-05-05T11:42:34.647Z",
       "category": "Other",
