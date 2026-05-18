@@ -1,6 +1,28 @@
 {
   "projects": [
     {
+      "id": "event-large-scale-print-design-1779114863741",
+      "createdAt": "2026-05-18T14:34:29.081Z",
+      "category": "Print Design",
+      "title": "Event & Large Scale Print Design",
+      "brief": "A sustained two-year collaboration focused on scaling a cohesive brand identity across diverse physical environments. The scope of work required a rigorous approach to layout precision, ensuring visual impact stayed consistent from handheld marketing collateral to large-format environmental graphics. By managing technical print specifications for various substrates, high-resolution assets were delivered and optimized for both massive event installations and high-traffic outdoor advertising.",
+      "deliverables": [
+        "High-impact billboard design",
+        "Large-format convention wall graphics",
+        "Professional rollup banners",
+        "Marketing flyers & print collateral",
+        "Multi-year design consultancy"
+      ],
+      "accent": "teal",
+      "confidential": true,
+      "images": [
+        "/portfolio/event-large-scale-print-design-1779114863741/image-0.jpg",
+        "/portfolio/event-large-scale-print-design-1779114863741/image-1.jpg",
+        "/portfolio/event-large-scale-print-design-1779114863741/image-2.jpg",
+        "/portfolio/event-large-scale-print-design-1779114863741/image-3.jpg"
+      ]
+    },
+    {
       "id": "asian-restaurant-contemporary-japanese-i-1779114708437",
       "createdAt": "2026-05-18T14:31:55.939Z",
       "category": "Brand Identity",
