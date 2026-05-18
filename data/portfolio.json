@@ -1,6 +1,30 @@
 {
   "projects": [
     {
+      "id": "asian-restaurant-contemporary-japanese-i-1779114708437",
+      "createdAt": "2026-05-18T14:31:55.939Z",
+      "category": "Brand Identity",
+      "title": "Asian Restaurant - Contemporary Japanese Identity",
+      "brief": "YUMI is a premium sushi restaurant that blends traditional Japanese artistry with a modern, high-contrast aesthetic. The central identity is built around the \"Yabusame\" (traditional mounted archery), reinterpreted through a raw, hand-drawn illustration style that suggests both precision and energy. The branding system utilizes a bold palette of crimson, obsidian, and parchment to create a visceral dining atmosphere across both physical and digital touchpoints. From the technical layout of the extensive menu to the environmental signage, the result is a cohesive, high-impact brand that feels both ancient and avant-garde.",
+      "deliverables": [
+        "•\tBrand Identity & Custom Illustration: ",
+        "•\tMenu Design",
+        "•\tEnvironmental Signage",
+        "•\tPrint Collateral",
+        "•\tBrand Guidelines"
+      ],
+      "accent": "coral",
+      "confidential": true,
+      "images": [
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-0.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-1.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-2.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-3.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-4.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-5.jpg"
+      ]
+    },
+    {
       "id": "event-large-scale-print-design-1778615264829",
       "createdAt": "2026-05-12T19:47:45.000Z",
       "category": "Print Design",
