@@ -1,6 +1,52 @@
 {
   "projects": [
     {
+      "id": "event-large-scale-print-design-1779114863741",
+      "createdAt": "2026-05-18T14:34:29.081Z",
+      "category": "Print Design",
+      "title": "Event & Large Scale Print Design",
+      "brief": "A sustained two-year collaboration focused on scaling a cohesive brand identity across diverse physical environments. The scope of work required a rigorous approach to layout precision, ensuring visual impact stayed consistent from handheld marketing collateral to large-format environmental graphics. By managing technical print specifications for various substrates, high-resolution assets were delivered and optimized for both massive event installations and high-traffic outdoor advertising.",
+      "deliverables": [
+        "High-impact billboard design",
+        "Large-format convention wall graphics",
+        "Professional rollup banners",
+        "Marketing flyers & print collateral",
+        "Multi-year design consultancy"
+      ],
+      "accent": "teal",
+      "confidential": true,
+      "images": [
+        "/portfolio/event-large-scale-print-design-1779114863741/image-0.jpg",
+        "/portfolio/event-large-scale-print-design-1779114863741/image-1.jpg",
+        "/portfolio/event-large-scale-print-design-1779114863741/image-2.jpg",
+        "/portfolio/event-large-scale-print-design-1779114863741/image-3.jpg"
+      ]
+    },
+    {
+      "id": "asian-restaurant-contemporary-japanese-i-1779114708437",
+      "createdAt": "2026-05-18T14:31:55.939Z",
+      "category": "Brand Identity",
+      "title": "Asian Restaurant - Contemporary Japanese Identity",
+      "brief": "YUMI is a premium sushi restaurant that blends traditional Japanese artistry with a modern, high-contrast aesthetic. The central identity is built around the \"Yabusame\" (traditional mounted archery), reinterpreted through a raw, hand-drawn illustration style that suggests both precision and energy. The branding system utilizes a bold palette of crimson, obsidian, and parchment to create a visceral dining atmosphere across both physical and digital touchpoints. From the technical layout of the extensive menu to the environmental signage, the result is a cohesive, high-impact brand that feels both ancient and avant-garde.",
+      "deliverables": [
+        "•\tBrand Identity & Custom Illustration: ",
+        "•\tMenu Design",
+        "•\tEnvironmental Signage",
+        "•\tPrint Collateral",
+        "•\tBrand Guidelines"
+      ],
+      "accent": "coral",
+      "confidential": true,
+      "images": [
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-0.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-1.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-2.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-3.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-4.jpg",
+        "/portfolio/asian-restaurant-contemporary-japanese-i-1779114708437/image-5.jpg"
+      ]
+    },
+    {
       "id": "full-house-nft-collection-1777981351791",
       "createdAt": "2026-05-05T11:42:34.647Z",
       "category": "Other",
